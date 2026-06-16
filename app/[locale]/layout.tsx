@@ -27,8 +27,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Hucky NextJS Template",
-  description: "Build Your NextJS App with Hucky",
+  title: "谷神的技术沙发",
+  description: "谷神的技术沙发",
 };
 
 export default async function RootLayout({
