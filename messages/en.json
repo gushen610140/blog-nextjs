@@ -1,0 +1,63 @@
+{
+  "Home": {
+    "title": "To get started, edit the page.tsx file.",
+    "description": "Looking for a starting point or more instructions? Head over to <templates>Templates</templates> or the <learning>Learning</learning> center.",
+    "deployNow": "Deploy Now",
+    "documentation": "Documentation"
+  },
+  "Dashboard": {
+    "buildApp": "Build Your Application",
+    "dataFetching": "Data Fetching"
+  },
+  "Sidebar": {
+    "brandName": "Hucky",
+    "brandSlogan": "Relieve Your Hands",
+    "playground": "Playground",
+    "history": "History",
+    "starred": "Starred",
+    "settings": "Settings",
+    "models": "Models",
+    "genesis": "Genesis",
+    "explorer": "Explorer",
+    "quantum": "Quantum",
+    "documentation": "Documentation",
+    "introduction": "Introduction",
+    "getStarted": "Get Started",
+    "tutorials": "Tutorials",
+    "changelog": "Changelog",
+    "general": "General",
+    "team": "Team",
+    "billing": "Billing",
+    "limits": "Limits",
+    "support": "Support",
+    "feedback": "Feedback",
+    "designEngineering": "Design Engineering",
+    "salesMarketing": "Sales & Marketing",
+    "travel": "Travel",
+    "platform": "Platform",
+    "project": "Project"
+  },
+  "User": {
+    "upgrade": "Upgrade to Pro",
+    "account": "Account",
+    "billing": "Billing",
+    "notifications": "Notifications",
+    "logout": "Log out"
+  },
+  "Landing": {
+    "heroSubtitle": "Build Your Next App with Confidence",
+    "scrollHint": "Scroll to explore",
+    "feature1Title": "Lightning Fast",
+    "feature1Desc": "Built on Next.js 16 with React 19 compiler for maximum performance out of the box.",
+    "feature2Title": "Secure by Default",
+    "feature2Desc": "Enterprise-grade authentication powered by Clerk with zero configuration overhead.",
+    "feature3Title": "Beautiful & Accessible",
+    "feature3Desc": "Polished UI components from shadcn with full i18n support via next-intl.",
+    "storyTitle": "Crafted for Modern Teams",
+    "storyDesc": "Hucky is a production-ready Next.js template that combines the best tools in the ecosystem. From authentication to internationalization, every piece is carefully chosen so you can focus on building your product.",
+    "techTitle": "Powered By",
+    "ctaTitle": "Ready to Build?",
+    "ctaDesc": "Start your next project with a solid foundation. Everything you need, nothing you don't.",
+    "ctaButton": "Get Started"
+  }
+}
