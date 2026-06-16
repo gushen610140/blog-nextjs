@@ -41,8 +41,11 @@ export function FooterSection() {
         })}
       </div>
       <p className="text-sm text-muted-foreground">
-        &copy; {new Date().getFullYear()} {t("footerCopyright")}
+        <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">
+          &copy; {t("recordInfo")}
+        </a>
       </p>
+      <span className="text-sm text-muted-foreground"></span>
     </div>
   );
 }
