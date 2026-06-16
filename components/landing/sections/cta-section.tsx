@@ -1,26 +1,48 @@
 "use client";
 
+import { Code2, Music2, Tv } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
-export function CtaSection() {
+const SOCIAL_LINKS = [
+  { icon: Code2, href: "https://github.com/gushen610140", label: "GitHub" },
+  {
+    icon: Tv,
+    href: "https://space.bilibili.com/34875940",
+    label: "BiliBili",
+  },
+  {
+    icon: Music2,
+    href: "https://www.douyin.com/user/MS4wLjABAAAAf6Q5VoHL_UfFQE8fmH3mgYCgL0tGxlpoSMLM9ZcKbpY",
+    label: "RSS",
+  },
+];
+
+export function FooterSection() {
   const t = useTranslations("Landing");
 
   return (
-    <section className="relative flex h-screen flex-col items-center justify-center text-center">
-      <h2 className="cta-title text-5xl font-bold tracking-tight text-zinc-100 opacity-0">
-        {t("ctaTitle")}
-      </h2>
-      <p className="cta-desc mt-4 max-w-md text-lg text-zinc-400 opacity-0">
-        {t("ctaDesc")}
+    <div className="flex flex-col items-center gap-4">
+      <div className="flex items-center gap-2">
+        {SOCIAL_LINKS.map((link) => {
+          const Icon = link.icon;
+          return (
+            <Button key={link.label} variant="ghost" size="icon" asChild>
+              <a
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={link.label}
+              >
+                <Icon className="h-5 w-5" />
+              </a>
+            </Button>
+          );
+        })}
+      </div>
+      <p className="text-sm text-muted-foreground">
+        &copy; {new Date().getFullYear()} {t("footerCopyright")}
       </p>
-      <a
-        href="/dashboard"
-        className="cta-button group mt-10 flex items-center gap-2 rounded-full bg-emerald-500 px-8 py-4 text-lg font-semibold text-black transition-all hover:bg-emerald-400 hover:shadow-lg hover:shadow-emerald-500/25 opacity-0"
-      >
-        {t("ctaButton")}
-        <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
-      </a>
-    </section>
+    </div>
   );
 }

@@ -1,10 +1,7 @@
 "use client";
 
+import { ScrollOverlay } from "@/components/landing/scroll-overlay";
+
 export default function Home() {
-  return (
-    <>
-      <h1>Home Page</h1>
-      <p>Welcome to the home page.</p>
-    </>
-  );
+  return <ScrollOverlay />;
 }
