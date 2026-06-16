@@ -145,7 +145,7 @@ function ToastItem({
         onClick={dismiss}
         className="ml-2 rounded p-0.5 text-muted-foreground hover:text-foreground transition-colors"
       >
-        <XIcon className="size-3.5" />
+        <XIcon className="size-3.5 cursor-pointer" />
       </button>
     </div>
   );
