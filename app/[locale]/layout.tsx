@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Sans, Geist, Geist_Mono, Playfair_Display } from "next/font/google";
+import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -24,6 +25,12 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const wenkai = localFont({
+  src: [{ path: "../../public/fonts/LXGWWenKaiLite-Regular.ttf" }],
+  variable: "--font-wenkai",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -57,6 +64,7 @@ export default async function RootLayout({
         "font-sans",
         dmSans.variable,
         playfairDisplayHeading.variable,
+        wenkai.variable,
       )}
     >
       <body className="min-h-full flex flex-col">
